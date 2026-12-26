@@ -1,0 +1,20 @@
+{
+  "name": "SCINApy",
+  "package": "SCINApy",
+  "version": "1.0.0",
+  "title": "مكتبة SCINApy للغة APL",
+  "description": "مكتبة SCINApy للغة APL. كلمات عربية للغة APL تلف حزمة SCINApy.",
+  "entry": "SCINApy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "SCINApy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "SCINApy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-SCINApy"
+}
