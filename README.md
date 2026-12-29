@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة SCINApy للغة APL
 
 مكتبة SCINApy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `SCINApy`.
